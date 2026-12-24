@@ -146,7 +146,7 @@ narrower options don't make it smaller. A failure is a tool error that says what
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/mudab-cli/blob/main/LICENSING.md)).
 Data: MUDAB's data comes from the coastal Länder and research institutions, hosted by the BfG
 and surfaced by the UBA. It has no open licence: its metadata gives the use constraint
