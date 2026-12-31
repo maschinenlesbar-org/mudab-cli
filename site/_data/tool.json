@@ -1,0 +1,16 @@
+{
+  "repo": "mudab-cli",
+  "bin": "mudab",
+  "example": "mudab stations --count 5",
+  "documents": "bafg.de",
+  "de": {
+    "title": "Messdaten aus Nord- und Ostsee",
+    "by": "Meeresumweltdatenbank",
+    "text": "`mudab` liefert Messstellen und Messwerte aus der Überwachung von Nord- und Ostsee, dazu die Schadstoffe, die Flüsse ins Meer tragen."
+  },
+  "en": {
+    "title": "Measurements from the North Sea and the Baltic Sea",
+    "by": "Marine environment database",
+    "text": "`mudab` returns stations and measurements from the monitoring of the North Sea and the Baltic Sea, plus the pollutants that rivers carry into the sea."
+  }
+}
